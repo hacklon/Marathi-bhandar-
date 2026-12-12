@@ -1,0 +1,22 @@
+<!doctype html><html lang="mr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>मराठी अभंग भांडार</title>
+<meta name="description" content="निवडक मराठी अभंग, अर्थ, इतिहास, मोडी आणि त्रिमितीय बाराखडी."><style>
+@font-face{font-family:BootLetter;src:url(./sign.ttf);font-display:swap}
+.boot{min-height:65vh;display:grid;place-content:center;justify-items:center;padding:20px;background:#fff8e9;color:#71310e;font-family:BootLetter,sans-serif}
+.boot-ring{font-size:28px;width:116px;height:116px;border-radius:50%;border:2px dashed #b76c32;display:grid;place-items:center;animation:boot-turn 7s linear infinite}
+@keyframes boot-turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.boot-ring{animation:none}}
+</style><script type="module" crossorigin src="./index-CZ9-lk9j.js"></script>
+<link rel="stylesheet" crossorigin href="./index-DeFD7zlF.css">
+
+<body><div id="root"><div class="boot" role="status"><div class="boot-ring" aria-hidden="true"><svg width="112" height="112" viewBox="0 0 112 112"><defs><path id="boot-circle" d="M56,56 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0"/></defs><text fill="currentColor" font-size="16"><textPath href="#boot-circle" textLength="257" lengthAdjust="spacing">अ आ इ ई उ ऊ ए ऐ ओ औ अं अः</textPath></text></svg></div><p id="boot-message">मराठी अभंग भांडार उघडत आहे…</p><noscript><p>अभंग वाचण्यासाठी JavaScript सुरू करा. बाराखडीचा PDF खाली उपलब्ध आहे.</p></noscript><a href="./barakhadi.pdf">बाराखडी तक्ता (PDF)</a></div></div><script>
+function showLoadHint() {
+ const message = document.getElementById('boot-message')
+ if (!message) return
+ message.textContent = 'पान उघडण्यास वेळ लागत आहे. पुन्हा प्रयत्न करा किंवा खालील तक्ता उघडा.'
+ document.querySelector('.boot-ring').style.animation = 'none'
+}
+window.addEventListener('error', event => {
+ if (event.target instanceof HTMLScriptElement && event.target.type === 'module') showLoadHint()
+}, true)
+setTimeout(showLoadHint, 8000)
+</script></body></html>
